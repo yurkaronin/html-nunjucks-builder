@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title | default("Мой сайт") }}</title>
+  <!-- Live Sass Compiler создаст assets/css/main.css -->
+  <link rel="stylesheet" href="{{ assets }}/styles/main.css">
+</head>
+<body>
+  {% include "sections/header.html" %}
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "sections/footer.html" %}
+
+
+  <script src="{{ assets }}/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+// Utils (переменные, миксины, функции)
+// @use "utils/variables";
+// @use "utils/mixins";
+// @use "utils/functions";
+
+// Базовые стили
+@use "base/fonts";
+@use "base/root";
+@use "base/global";
+@use "base/support";
+
+// Компоненты
+// @use "components/buttons";
+// @use "components/cards";
+
+// Layout
+// @use "layout/header";
+// @use "layout/footer";
+// @use "layout/grid";
+
+// Страницы
+// @use "pages/home";
+// @use "pages/about";
