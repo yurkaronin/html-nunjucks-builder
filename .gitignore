@@ -41,6 +41,13 @@ Thumbs.db
 ehthumbs.db
 [Dd]esktop.ini
 
+# CSS файлы в папке assets/css (генерируются из SCSS)
+assets/styles/*.css
+assets/styles/**/*.css
+assets/styles/*.css.map
+assets/styles/**/*.css.map
+# !assets/styles/*.min.css  # если нужно оставить минифицированные версии
+
 # ====================
 # НЕ исключаем (важные файлы)
 # ====================
